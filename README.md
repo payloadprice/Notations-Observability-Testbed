@@ -2,6 +2,14 @@
 
 **Inspect which state or parameter directions a declared model can distinguish.**
 
+## Notation Systems and this instrument
+
+**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting expert knowledge and observations to bounded, inspectable work.** Its industrial domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+
+This independently scoped instrument supplies **model-conditional observability and local identifiability diagnostics**. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) is the shared workbench/control plane, retaining NET / `net` / `ciw` identities. It coordinates typed operations without absorbing this provider's mathematics. The current repository is `Observability-Testbed`; older names and pins below remain historical compatibility context.
+
+The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed adapters. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference workload, not physical validation. Evidence, operation, execution, result and verification identities stay distinct. General capture and dependency-aware rebuilding remain development targets; logical containers are not OS security sandboxes. Existing APIs, numerical limits and licences are unchanged. Evaluate accepted, integrated work alongside human effort, cost, rework and domain-specific quality.
+
 | NET micro-tool | Identity and scope |
 | --- | --- |
 | User-facing name | **Observability Check** |
