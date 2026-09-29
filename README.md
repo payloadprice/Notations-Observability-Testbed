@@ -1,20 +1,20 @@
-# Observability Check
+# Notations Observability
 
 **Inspect which state or parameter directions a declared model can distinguish.**
 
+[Run](#install-and-run) · [Operations](#implemented-operations) · [Limits](#limits) · [Research profile](#research-profile)
+
 ## Notation Systems and this instrument
 
-**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting expert knowledge and observations to bounded, inspectable work.** Its industrial domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** This instrument supplies finite-horizon linear observability and local sensitivity diagnostics. [Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) composes supported work without absorbing its mathematics.
 
-This independently scoped instrument supplies **model-conditional observability and local identifiability diagnostics**. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) is the shared workbench/control plane, retaining NET / `net` / `ciw` identities. It coordinates typed operations without absorbing this provider's mathematics. The current repository is `Observability-Testbed`; older names and pins below remain historical compatibility context.
-
-The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed adapters. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference workload, not physical validation. Evidence, operation, execution, result and verification identities stay distinct. General capture and dependency-aware rebuilding remain development targets; logical containers are not OS security sandboxes. Existing APIs, numerical limits and licences are unchanged. Evaluate accepted, integrated work alongside human effort, cost, rework and domain-specific quality.
+The current repository is `Notations-Observability-Testbed`; OIT / `oit`, operation contracts and historical pins retain their identities. The firm's operational products and Cartesian Graphics' creative/IP work remain separate applications, not proof of physical validity. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
 
 | NET micro-tool | Identity and scope |
 | --- | --- |
-| User-facing name | **Observability Check** |
+| User-facing name | **Observability** (historical display: Observability Check) |
 | Proposed NET operation family | `diagnostics.observability` |
-| Implementation repository | `Observability-Identifiability-Testbed` |
+| Implementation repository | `Notations-Observability-Testbed` |
 | Existing provider and import | Observability and Identifiability Testbed / OIT; `oit` |
 | Existing APIs | `lti_observability`, `local_identifiability`, `rank_diagnostics` |
 | Current boundary | Finite-horizon discrete-time linear observability and local parameter-sensitivity diagnostics |
@@ -26,12 +26,12 @@ model, coordinate scales, horizon, evaluation point and numerical tolerances.
 A full-rank matrix alone does not establish practical sensor adequacy.
 
 NET owns session composition and dispatch; this provider owns observability and
-local information diagnostics. **Sensor Placement** ranks supplied alternatives;
+local information diagnostics. **SensorDesign** ranks supplied alternatives;
 this tool does not choose or install sensors. Evidence, operation specifications,
-execution attempts and verification records remain distinct. Repository URLs,
-imports, schemas, historical pins and licence terms are unchanged.
+execution attempts and verification records remain distinct. Imports, schemas,
+historical pins and licence terms are unchanged.
 
-[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Stack placement and ownership](docs/STACK.md) · [Diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md) · [License](LICENSE)
+[Notations Systems Terminal (CIW)](https://github.com/giasonpooni/Notations-Systems-Terminal) · [Stack placement and ownership](docs/STACK.md) · [Diagram atlas](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md) · [License](LICENSE)
 
 A bounded scientific instrument for **finite-horizon linear observability** and
 **local parameter sensitivity diagnostics**. Given a declared model or Jacobian,
@@ -42,7 +42,6 @@ The implemented foundation is a Python/NumPy library with analytical fixtures,
 a runnable replay example and CI for Python 3.11 and 3.12. A full-rank result is
 conditional on the supplied model, coordinate scales, horizon and tolerances; it
 is not a claim that a physical plant is observable or globally identifiable.
-
 
 ```mermaid
 flowchart TD
@@ -121,9 +120,16 @@ Observation evidence, requested operation, individual execution, numerical resul
 and independent verification retain separate identities. A rank result does not
 constitute verification or evidence admission. See [CONTRACT.md](CONTRACT.md).
 
-**Notations Engineering Terminal** is the current title of the existing CIW
-workbench. Its package, commands, session schemas and retained runtime pins are
-unchanged by this documentation naming update.
+**Notations Systems Terminal** is the workbench title. Existing NET / `net` /
+`ciw` interfaces, session schemas and retained runtime pins remain unchanged.
+
+## Research profile
+
+**Question:** which distinctions does a declared observation model preserve, and how sensitive are those diagnostics to horizon, scaling and noise assumptions? The existing full-rank and rank-deficient fixtures are concrete starting points.
+
+Proposed experiments compare rank/subspace behavior, conditioning, model perturbations and omitted measurements under fixed tolerances. They can test candidate representation reductions, but deleting state coordinates without retaining external coupling changes the problem. Local rank is not global nonlinear observability or a minimum-representation theorem.
+
+Measure numerical agreement and refusal behavior before resource savings. Shared language wrappers are not independent implementations; CUDA, additional backends and automatic telemetry require separate development. [Research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
 
 ## Limits
 
@@ -133,4 +139,4 @@ unchanged by this documentation naming update.
 - No automatic differentiation, estimator, design optimizer, policy enforcement or operational control is included.
 - Replay is deterministic in its declared operation; SVD direction signs and repeated-singular-value bases can differ across numerical libraries.
 
-License: MPL-2.0. See [LICENSE](LICENSE).
+License: MPL-2.0. See [LICENSE](LICENSE). This documentation changes no numerical code, tests, dependencies or release status and reports no new runtime qualification.
