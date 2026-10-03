@@ -50,15 +50,17 @@ Solid arrows show the two implemented numerical paths. Both diagnose supplied mo
 
 ## Organization
 
-**Notation Systems Inc** is the parent organization.
+**Notation Systems Inc** is the parent organization: a scientific computing and systems engineering company developing computational instruments, software and interactive environments for understanding and building physical and virtual systems.
+
+The company's development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation and execution, from materials and machines to interactive worlds.
 
 | Division | Focus |
 | --- | --- |
-| **Notations Gaming** | Games, graphics and interactive worlds. |
-| **Notations Manufacturing** | Industrial design, materials and manufacturing systems. |
-| **Notations Laboratories** | Research, scientific computing, simulation and experimental validation. |
+| **Notations Gaming** | Games, graphics, world building, interactive environments and gameplay simulation. |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication and production systems. |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials and simulation. |
 
-This repository contributes observability analysis and testbed tools to **Notations Laboratories**, supporting state estimation and instrumentation across the divisions.
+**Repository role:** Observability Check contributes finite horizon linear observability and local parameter sensitivity diagnostics to **Notations Laboratories**. It supports decisions about what can be estimated or measured in future sensor fusion and cyberphysical systems; rank alone does not establish practical sensor adequacy.
 
 ## Install and run
 
