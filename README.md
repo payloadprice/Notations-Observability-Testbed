@@ -4,11 +4,25 @@
 
 [Run](#install-and-run) · [Operations](#implemented-operations) · [Limits](#limits) · [Research profile](#research-profile)
 
-## Notation Systems and this instrument
+## Organization
 
-**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** This instrument supplies finite-horizon linear observability and local sensitivity diagnostics. [Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) composes supported work without absorbing its mathematics.
+**Notation Systems Inc** is the parent organization: a scientific computing and systems engineering company developing computational instruments, software and interactive environments for understanding and building physical and virtual systems.
 
-The current repository is `Notations-Observability-Testbed`; OIT / `oit`, operation contracts and historical pins retain their identities. The firm's operational products and Cartesian Graphics' creative/IP work remain separate applications, not proof of physical validity. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
+The company's development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation and execution, from materials and machines to interactive worlds.
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics, world building, interactive environments and gameplay simulation. |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication and production systems. |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials and simulation. |
+
+**Repository role:** Observability Check contributes finite horizon linear observability and local parameter sensitivity diagnostics to **Notations Laboratories**. It supports decisions about what can be estimated or measured in future sensor fusion and cyberphysical systems; rank alone does not establish practical sensor adequacy.
+
+## Instrument role
+
+**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** This instrument supplies finite-horizon linear observability and local sensitivity diagnostics. [Notations Systems Terminal](https://github.com/atomtrapping/Notations-Systems-Terminal) composes supported work without absorbing its mathematics.
+
+The current repository is `Notations-Observability-Testbed`; OIT / `oit`, operation contracts and historical pins retain their identities. The firm's operational products and Notations Gaming' creative/IP work remain separate applications, not proof of physical validity. [Current organization](#organization).
 
 | NET micro-tool | Identity and scope |
 | --- | --- |
@@ -31,7 +45,7 @@ this tool does not choose or install sensors. Evidence, operation specifications
 execution attempts and verification records remain distinct. Imports, schemas,
 historical pins and licence terms are unchanged.
 
-[Notations Systems Terminal (CIW)](https://github.com/giasonpooni/Notations-Systems-Terminal) · [Stack placement and ownership](docs/STACK.md) · [Diagram atlas](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md) · [License](LICENSE)
+[Notations Systems Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) · [Stack placement and ownership](docs/STACK.md) · [Diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md) · [License](LICENSE)
 
 A bounded scientific instrument for **finite-horizon linear observability** and
 **local parameter sensitivity diagnostics**. Given a declared model or Jacobian,
@@ -129,7 +143,7 @@ constitute verification or evidence admission. See [CONTRACT.md](CONTRACT.md).
 
 Proposed experiments compare rank/subspace behavior, conditioning, model perturbations and omitted measurements under fixed tolerances. They can test candidate representation reductions, but deleting state coordinates without retaining external coupling changes the problem. Local rank is not global nonlinear observability or a minimum-representation theorem.
 
-Measure numerical agreement and refusal behavior before resource savings. Shared language wrappers are not independent implementations; CUDA, additional backends and automatic telemetry require separate development. [Research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
+Measure numerical agreement and refusal behavior before resource savings. Shared language wrappers are not independent implementations; CUDA, additional backends and automatic telemetry require separate development. [Historical research protocol](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
 
 ## Limits
 
