@@ -48,6 +48,18 @@ flowchart TD
 
 Solid arrows show the two implemented numerical paths. Both diagnose supplied models in declared coordinates; neither path estimates a plant state or establishes global identifiability.
 
+## Organization
+
+**Notation Systems Inc** is the parent organization.
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics and interactive worlds. |
+| **Notations Manufacturing** | Industrial design, materials and manufacturing systems. |
+| **Notations Laboratories** | Research, scientific computing, simulation and experimental validation. |
+
+This repository contributes observability analysis and testbed tools to **Notations Laboratories**, supporting state estimation and instrumentation across the divisions.
+
 ## Install and run
 
 ```sh
