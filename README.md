@@ -23,7 +23,7 @@ this tool does not choose or install sensors. Evidence, operation specifications
 execution attempts and verification records remain distinct. Repository URLs,
 imports, schemas, historical pins and licence terms are unchanged.
 
-[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Stack placement and ownership](docs/STACK.md) · [Diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md) · [License](LICENSE)
+[Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) · [Stack placement and ownership](docs/STACK.md) · [Diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md) · [License](LICENSE)
 
 A bounded scientific instrument for **finite-horizon linear observability** and
 **local parameter sensitivity diagnostics**. Given a declared model or Jacobian,
